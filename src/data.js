@@ -11,9 +11,9 @@
 export const profile = {
   name: 'Prem Tiwari',
   role: 'BTech CSE (AI) Student',
-  headline: "Hey, I'm Prem — a Full Stack Developer in the making",
+  headline: "Hey, I'm Prem — a Full-Stack & Cloud Security Engineer",
   tagline:
-    'Passionate about building web applications and exploring modern technologies. Currently focused on Full Stack Development with a growing interest in Cyber Security.',
+    'I build AI-powered, real-time web applications and production-ready cloud systems with React, FastAPI, AWS, and Supabase.',
   available: 'Open for internships & projects',
 
   // Resume: apni PDF "resume.pdf" naam se `public/` folder me daalo.
@@ -23,10 +23,10 @@ export const profile = {
 
 export const about = {
   paragraphs: [
-    "I'm a passionate computer science student with a strong foundation in web development and programming. Currently pursuing my BTech in CSE with a specialization in Artificial Intelligence, I'm dedicated to building practical solutions that make a difference.",
-    'My journey started with a Diploma in Information Technology from Parul University, where I developed my core programming skills. Now, I\'m expanding my expertise in Full Stack Development while maintaining a keen interest in Cyber Security.',
+    "I'm a Full-Stack and Cloud Security Engineer in the making, pursuing BTech in Computer Science Engineering with an AI specialization. I build AI-powered, real-time applications across React, FastAPI, Supabase, LiveKit, and AWS.",
+    'My work includes production security hardening, real-time infrastructure fixes, ATS and WhatsApp integrations, cloud deployment, and CI/CD. I started with a Diploma in Information Technology from Parul University and continue to focus on reliable, secure full-stack systems.',
   ],
-  focus: ['Full Stack Development', 'Python', 'AI / Deep Learning', 'Cyber Security'],
+  focus: ['Full-Stack Development', 'AWS & Cloud', 'AI Applications', 'Cloud Security'],
 }
 
 export const education = [
@@ -54,15 +54,17 @@ export const skills = [
       { name: 'Python', level: 'Advanced' },
       { name: 'JavaScript', level: 'Proficient' },
       { name: 'TypeScript', level: 'Proficient' },
+      { name: 'SQL', level: 'Proficient' },
     ],
   },
   {
     category: 'Web Development',
     items: [
       { name: 'React', level: 'Proficient' },
+      { name: 'Chakra UI', level: 'Proficient' },
       { name: 'HTML', level: 'Proficient' },
       { name: 'CSS', level: 'Proficient' },
-      { name: 'Vite', level: 'Familiar' },
+      { name: 'Vite', level: 'Proficient' },
     ],
   },
   {
@@ -79,16 +81,19 @@ export const skills = [
     category: 'Databases',
     items: [
       { name: 'Prisma ORM', level: 'Proficient' },
-      { name: 'PostgreSQL / SQLite', level: 'Familiar' },
+      { name: 'PostgreSQL / SQLite', level: 'Proficient' },
+      { name: 'Supabase', level: 'Proficient' },
       { name: 'Database Design', level: 'Familiar' },
     ],
   },
   {
     category: 'DevOps & Tools',
     items: [
-      { name: 'Docker & Compose', level: 'Familiar' },
-      { name: 'Git & GitHub', level: 'Familiar' },
-      { name: 'Third-party APIs', level: 'Familiar' },
+      { name: 'AWS EC2 / S3', level: 'Proficient' },
+      { name: 'Docker & Compose', level: 'Proficient' },
+      { name: 'GitHub Actions', level: 'Proficient' },
+      { name: 'Vercel / CloudFormation', level: 'Proficient' },
+      { name: 'Git & GitHub', level: 'Proficient' },
     ],
   },
   {
@@ -106,6 +111,24 @@ export const skills = [
 // Sabse strong project sabse upar rakha hai — recruiters pehla card
 // hi dhyaan se dekhte hain.
 export const projects = [
+  {
+    title: 'Netron AI',
+    subtitle: 'AI Video Interview & Technical Screening Platform',
+    description:
+      'A real-time AI interviewing platform with voice, in-browser coding, transcript-cited evaluation, server-side proctoring, and WhatsApp/ATS recruiter workflows. Hardening work covered strict CSP enforcement, AWS IMDSv2, S3 restrictions, secure environment refresh, DAST audits, LiveKit room fixes, and CI/CD reliability.',
+    tech: [
+      'React',
+      'FastAPI',
+      'Supabase',
+      'LiveKit',
+      'AWS',
+      'Docker',
+      'GitHub Actions',
+    ],
+    live: null,
+    code: null,
+    featured: true,
+  },
   {
     title: 'AI Study Helper',
     subtitle: 'AI-Powered Learning & Interactive Simulation Platform',
