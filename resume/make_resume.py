@@ -33,7 +33,7 @@ from reportlab.platypus import (
 # ══════════════════════════════════════════════════════════
 
 NAME = "PREM TIWARI"
-TITLE = "Full-Stack Developer &amp; AI  |  BTech CSE (AI)"
+TITLE = "Full-Stack &amp; Cloud Security Engineer  |  BTech CSE (AI)"
 
 CONTACT = [
     ("premt8544@gmail.com", "mailto:premt8544@gmail.com"),
@@ -46,22 +46,20 @@ CONTACT = [
 ]
 
 SUMMARY = (
-    "BTech CSE (AI) student with a Diploma in Information Technology and a UI/UX "
-    "web design internship, building production-style full-stack applications and "
-    "AI-powered learning systems. Comfortable across React/TypeScript front-ends, "
-    "FastAPI and Node.js backends, Gemini AI integrations, real-time Socket.io "
-    "layers, and Docker-based delivery. Seeking internships in full-stack "
-    "development or AI/ML."
+    "Full-Stack and Cloud Security Engineer building AI-powered real-time web "
+    "applications with React, FastAPI, Supabase, LiveKit, and AWS. Experience "
+    "hardening production security, fixing real-time infrastructure, integrating "
+    "ATS/WhatsApp workflows, and shipping reliable CI/CD deployments."
 )
 
 SKILLS = [
-    ("Languages", "Python (Advanced), JavaScript, TypeScript"),
-    ("Frontend", "React, HTML, CSS, Vite, Responsive Design, UI/UX"),
-    ("Backend", "Node.js, Express, FastAPI, REST APIs, Socket.io / WebSockets"),
-    ("Databases", "Prisma ORM, PostgreSQL, SQLite, Database Design"),
+    ("Languages", "Python, JavaScript, TypeScript, SQL"),
+    ("Frontend", "React, Chakra UI, Vite, HTML, CSS, Responsive Design"),
+    ("Backend", "FastAPI, Node.js, Express, REST APIs, Socket.io / WebSockets"),
+    ("Databases", "Supabase, Prisma ORM, PostgreSQL, SQLite"),
     ("AI / ML", "Google Gemini AI, TensorFlow/Keras, CNNs, Transfer Learning, OpenCV, Grad-CAM"),
-    ("Tools", "Docker &amp; Compose, Git &amp; GitHub, Streamlit, JWT, Third-party APIs"),
-    ("Interests", "Cyber Security, System Architecture"),
+    ("Cloud / DevOps", "AWS EC2/S3/CloudFormation, Docker, GitHub Actions, Vercel"),
+    ("Security", "CSP, IMDSv2, Secrets Hygiene, OWASP ZAP, DAST, Secure CI/CD"),
 ]
 
 # Internship / job mile to yahan add karo. Khaali hai to resume me
@@ -94,6 +92,19 @@ EXPERIENCE = [
 ]
 
 PROJECTS = [
+    {
+        "name": "Netron AI",
+        "subtitle": "AI Video Interview &amp; Technical Screening Platform",
+        "stack": "React, Vite, FastAPI, Supabase, LiveKit, AWS, Docker, GitHub Actions, Vercel",
+        "bullets": [
+            "Built an AI-powered live interview platform with voice/code interviews, "
+            "transcript-cited reports, server-side proctoring and WhatsApp/ATS workflows.",
+            "Hardened production CSP and AWS infrastructure; replaced runtime Ajv compilation, "
+            "enabled IMDSv2, restricted S3 CORS, secured environment refresh and added resource limits.",
+            "Fixed LiveKit room joining with unique proctor identities, improved auth/routing "
+            "flows, and ran DAST/header audits with OWASP ZAP and production CI checks.",
+        ],
+    },
     {
         "name": "AI Study Helper",
         "subtitle": "AI-Powered Learning &amp; Interactive Simulation Platform",
