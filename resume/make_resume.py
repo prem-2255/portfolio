@@ -46,10 +46,10 @@ CONTACT = [
 ]
 
 SUMMARY = (
-    "Full-Stack and Cloud Security Engineer building AI-powered real-time web "
-    "applications with React, FastAPI, Supabase, LiveKit, and AWS. Experience "
-    "hardening production security, fixing real-time infrastructure, integrating "
-    "ATS/WhatsApp workflows, and shipping reliable CI/CD deployments."
+    "Full-Stack and Cloud Security Engineer building AI-powered apps with React, "
+    "FastAPI, Supabase, LiveKit, and AWS. I have improved app and cloud security, "
+    "fixed real-time features, connected ATS and WhatsApp tools, and helped teams "
+    "ship reliable updates."
 )
 
 SKILLS = [
@@ -97,53 +97,51 @@ PROJECTS = [
         "subtitle": "AI Video Interview &amp; Technical Screening Platform",
         "stack": "React, Vite, FastAPI, Supabase, LiveKit, AWS, Docker, GitHub Actions, Vercel",
         "bullets": [
-            "Built an AI-powered live interview platform with voice/code interviews, "
-            "transcript-cited reports, server-side proctoring and WhatsApp/ATS workflows.",
-            "Hardened production CSP and AWS infrastructure; replaced runtime Ajv compilation, "
-            "enabled IMDSv2, restricted S3 CORS, secured environment refresh and added resource limits.",
-            "Fixed LiveKit room joining with unique proctor identities, improved auth/routing "
-            "flows, and ran DAST/header audits with OWASP ZAP and production CI checks.",
+            "Built an AI interview platform with live voice and coding interviews, "
+            "reports linked to transcript evidence, online proctoring, and WhatsApp/ATS tools.",
+            "Improved app and AWS security with a strict CSP, IMDSv2, limited S3 access, "
+            "safer environment updates, and container resource limits.",
+            "Fixed LiveKit room access, improved sign-in and routing, and checked "
+            "site security and headers with OWASP ZAP.",
         ],
     },
     {
         "name": "AI Study Helper",
-        "subtitle": "AI-Powered Learning &amp; Interactive Simulation Platform",
+        "subtitle": "AI Study and Practice Platform",
         "stack": "React 18, FastAPI, Python, Google Gemini AI, SQLite, JWT, Tailwind CSS",
         "bullets": [
-            "Built a full-stack AI tutor with note/PDF summarization, concept simplification, "
-            "MCQ quiz generation, personalized study plans and Socratic tutoring.",
-            "Added a YouTube lecture analyzer plus interactive system-failure simulations "
-            "and a visual logic builder to support multi-modal, hands-on learning.",
-            "Hardened the application through a 12-point security audit covering JWT auth, "
-            "sliding-window rate limiting, prompt-injection defenses and magic-byte PDF validation.",
+            "Built an AI tutor that summarizes notes and PDFs, explains topics, creates "
+            "quizzes and study plans, and helps students learn through guided questions.",
+            "Added YouTube lecture reviews, system failure practice scenarios, and a "
+            "visual tool for learning logic.",
+            "Improved security with JWT sign-in, request limits, prompt-injection checks, "
+            "and safer PDF uploads.",
         ],
     },
     {
         "name": "RentApp",
-        "subtitle": "Full-Stack PropTech &amp; Rental Management Platform",
+        "subtitle": "Property Rental and Management Platform",
         "stack": "React 19, TypeScript, Node.js, Express, Prisma ORM, Socket.io, Docker",
         "bullets": [
-            "Architected a multi-role platform (tenant, owner, admin) with route guards "
-            "enforced on both client and server, plus passwordless phone-OTP login.",
-            "Built a real-time layer with Socket.io for sub-second chat, booking updates "
-            "and emergency broadcasts, using room-based scoping per property and user.",
-            "Delivered end-to-end lease onboarding: canvas e-signatures, multi-app UPI "
-            "checkout with instant receipts, QR visitor passes and maintenance ticketing.",
-            "Modelled related entities in Prisma with strict foreign-key constraints and "
-            "containerised the multi-tier stack using Docker Compose multi-stage builds.",
+            "Built separate tenant, owner, and admin access, with phone-code sign-in "
+            "and access checks in both the app and server.",
+            "Added live chat, booking updates, and emergency messages with Socket.io.",
+            "Added online lease signing, UPI payments and receipts, QR visitor passes, "
+            "and maintenance requests.",
+            "Connected the app's data with Prisma and packaged its services with Docker Compose.",
         ],
     },
     {
         "name": "Skin Cancer Classification System",
-        "subtitle": "AI-Powered Computer-Aided Diagnosis",
+        "subtitle": "AI Tool for Classifying Skin Lesions",
         "stack": "Python, TensorFlow/Keras, OpenCV, Transfer Learning, Grad-CAM, Streamlit",
         "bullets": [
-            "Trained a CNN via transfer learning on HAM10000 (10,015 dermoscopic images) "
-            "to classify lesions as benign or malignant — 92.4% accuracy, 0.94 ROC-AUC.",
-            "Handled class imbalance and applied preprocessing plus augmentation "
-            "(rotation, flip, zoom); evaluated with precision, recall, F1 and ROC-AUC.",
-            "Added Grad-CAM explainability and shipped a Streamlit app that returns a "
-            "prediction with a confidence score for any uploaded lesion image.",
+            "Trained a model on 10,015 HAM10000 skin images to classify lesions as "
+            "benign or malignant, reaching 92.4% accuracy and 0.94 ROC-AUC.",
+            "Prepared and augmented images to improve training, then checked results "
+            "using precision, recall, F1, and ROC-AUC.",
+            "Added Grad-CAM image highlights and a Streamlit app that shows a result "
+            "and confidence score for each uploaded image.",
         ],
     },
     {
@@ -151,8 +149,8 @@ PROJECTS = [
         "subtitle": "Scrap Collection Platform",
         "stack": "Python, Web Development",
         "bullets": [
-            "Web platform for requesting scrap pickup by location, with pricing driven by "
-            "current market rates — built around sustainability and digital convenience.",
+            "Built a website where users can request scrap pickup and view prices "
+            "based on current market rates.",
         ],
     },
     # NOTE: "Portfolio Website" project yahan se hata diya, kyunki uska link
